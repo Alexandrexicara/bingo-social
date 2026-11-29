@@ -11,7 +11,7 @@ npm ci
 npm start
 \`\`\`
 
-Configure as variáveis de ambiente antes de iniciar.
+Configure as variáveis de ambiente antes de iniciar. Para criar a primeira conta administradora, defina `ADMIN_EMAIL` e `ADMIN_PASSWORD` antes da primeira inicialização do banco; a conta é criada apenas se esse e-mail ainda não existir.
 
 ## Banco de dados
 
@@ -31,6 +31,8 @@ Obrigatórias para produção:
 | \`DATABASE_URL\` | Conexão com o PostgreSQL do Neon |
 | \`JWT_SECRET\` | Assinatura das sessões JWT (mínimo 32 caracteres) |
 | \`CREDENTIALS_ENCRYPTION_KEY\` | Criptografia AES-256-GCM das credenciais Woovi das instituições |
+| `ADMIN_EMAIL` | E-mail da primeira conta administradora |
+| `ADMIN_PASSWORD` | Senha inicial do administrador (mínimo 12 caracteres) |
 
 Integração Woovi:
 
